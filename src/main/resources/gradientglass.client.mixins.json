@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "refmap": "client-seamless-gradient-glass-refmap.json",
+  "package": "com.ixce.gradientglass.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["BeaconBlockEntityMixin", "BeaconRendererMixin", "QuickCraftPreviewMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
