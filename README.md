@@ -1,6 +1,6 @@
 # 无缝渐变玻璃 (Seamless Gradient Glass)
 
-
+> Origin src: https://github.com/iXce903/seamless-gradient-glass
 
 一个适用于 Minecraft Java 1.19.4 以上的 Fabric 客户端模组。它能让相邻的玻璃连成一整面透明玻璃墙——只保留外缘细框和玻璃表面的斜向反光，颜色则会顺着相邻方块在水平和竖直方向上自然渐变。每次放置或敲掉玻璃都会实时刷新渲染。
 
