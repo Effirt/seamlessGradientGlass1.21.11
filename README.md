@@ -1,3 +1,5 @@
+#Deprecated!
+
 # 无缝渐变玻璃 (Seamless Gradient Glass)
 
 > Origin src: https://github.com/iXce903/seamless-gradient-glass
